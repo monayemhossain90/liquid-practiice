@@ -1,0 +1,12 @@
+{% case product.color %}
+    {% when green %}
+    <h2> it is green </h2>
+    {% when red %}
+         <h2> it is red </h2>
+    {% when yellow %}
+        <h2> it is yellow </h2>
+        
+    {% else %}
+        <h2> it has no color </h2>
+        
+{% endcase %}
