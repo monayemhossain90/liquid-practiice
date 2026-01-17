@@ -1,0 +1,20 @@
+
+{% comment %} 
+Pic first item from array 
+{% endcomment %}
+
+{{ % assign color = "red","green","yellow","orange" | split : "," | "first" %}}
+
+{% comment %} 
+Pic last item from array 
+{% endcomment %}
+
+{{ "red","green", "yellow", "orange" | split:"," |"last" }}
+
+{{  5 | plus:5 }}
+{{ 10 | minus:5 }}
+{{ 20 | times:5 }}
+{{ 100 | | divided_by: 2 }}
+{{ 50 |  times: 1 }}
+{{ 5 | plus: 1 }}
+{{ 25 | modulo: 2 }}
